@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#090E1A</color>
+    <color name="surface1">#0F1629</color>
+    <color name="neon_cyan">#00E5FF</color>
+    <color name="neon_purple">#7C4DFF</color>
+    <color name="neon_green">#00E676</color>
+    <color name="text_primary">#E8F0FE</color>
+    <color name="text_secondary">#8899BB</color>
+</resources>

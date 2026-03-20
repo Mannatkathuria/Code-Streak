@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Code Tracker</string>
+    <string name="streak_widget_description">Shows your coding streak</string>
+    <string name="stats_widget_description">Shows your coding stats and today\'s progress</string>
+</resources>

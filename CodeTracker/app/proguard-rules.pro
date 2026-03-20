@@ -1,0 +1,4 @@
+-keep class com.codetracker.data.models.** { *; }
+-keep class com.codetracker.widget.** { *; }
+-dontwarn okhttp3.**
+-dontwarn retrofit2.**
